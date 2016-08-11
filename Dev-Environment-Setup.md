@@ -55,6 +55,10 @@ Then create a file at *~/.ssh/config* and chuck the following:
     Host github.com
       IdentityFile ~/.ssh/tynt_id_rsa
 
+And ensure the same restrictive perms on the `config` file
+
+    chmod 600 config
+
 Now your GitHub will behave and automagically use this SSH file as your GitHub SSH key.
 
 ### Pull into your repository
