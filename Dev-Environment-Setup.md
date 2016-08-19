@@ -72,6 +72,10 @@ You'll need to go to the WordPress folder on the VCCW instance, initialise it, s
     git checkout -b staging
     git checkout -b dev/<your name here or whatever>
 
+    git checkout staging
+    git merge dev/<your name here or whatever>
+    git push origin staging
+
 Whenever you have something that's staging-ready, then merge your dev branch into staging, and push to the remote. We have configured some webhooks and listeners which will auto-update https://stage.tynt.io whenever a push to staging is made.
 
 ### $$$
