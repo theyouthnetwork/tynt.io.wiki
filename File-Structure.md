@@ -4,9 +4,11 @@ Parent theme:
 
     cd /var/www/wordpress/wp-content/themes/revive
 
-Child theme:
+Child theme and key child theme files:
 
     cd /var/www/wordpress/wp-content/themes/tyntrevive
+    /var/www/wordpress/wp-content/themes/tyntrevive/functions.php
+    /var/www/wordpress/wp-content/themes/tyntrevive/style.css
 
 How to use child themes 101: https://codex.wordpress.org/Child_Themes
 
