@@ -36,6 +36,7 @@ Password page:
 
 Home page:
 
+    /var/www/wordpress/wp-content/themes/tyntrevive/index.php
     /var/www/wordpress/wp-content/themes/tyntrevive/header.php
     /var/www/wordpress/wp-content/themes/tyntrevive/featured-area2.php
 
